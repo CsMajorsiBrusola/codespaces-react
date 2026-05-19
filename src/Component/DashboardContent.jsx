@@ -7,7 +7,7 @@ const DashboardContent = ({ requests, onVerify, stats, setView }) => (
   <div className="p-8 max-w-7xl mx-auto">
     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
       <StatCard label="Total Pending" value={stats.totalPending} icon={Clock} color="text-slate-500" />
-      <StatCard label="Express Queue" value={stats.expressQueue} icon={Zap} color="text-slate-500" />
+      <StatCard label="Express Queue" value={stats.expressQueue} icon={Zap} color="text-emerald-500" />
       <StatCard label="Manual Review" value={stats.manualReview} icon={UserCheck} color="text-amber-500" />
       <StatCard label="Investigate/Flagged" value={stats.investigate} icon={ShieldAlert} color="text-rose-500" />
     </div>

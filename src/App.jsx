@@ -5,6 +5,7 @@ import {
   Clock,
   LayoutDashboard,
   ArrowLeft,
+  ChevronLeft,
   ChevronRight,
   Zap,
   UserCheck,
@@ -240,7 +241,7 @@ const App = () => {
 
         <div className="p-4 border-t border-slate-100">
           <button onClick={() => setSidebarOpen(!sidebarOpen)} className="w-full mb-4 flex justify-center p-2 hover:bg-slate-50 rounded-lg text-slate-400">
-            <ChevronRight className={`transition-transform ${sidebarOpen ? 'rotate-180' : ''}`} size={20} />
+            {sidebarOpen ? <ChevronLeft size={20} /> : <ChevronRight size={20} />}
           </button>
           <div className="flex flex-col gap-3 p-2 bg-slate-50 rounded-xl overflow-hidden">
             {sidebarOpen && (
@@ -251,7 +252,7 @@ const App = () => {
                 </div>
                 <button
                   onClick={handleLogout}
-                  className="w-full text-center text-xs font-bold uppercase tracking-widest text-rose-500 hover:text-rose-600 active:text-rose-700 transition-colors py-2 rounded-lg focus:outline-none"
+                  className="w-full text-center text-xs font-bold uppercase tracking-widest text-rose-500 hover:text-rose-600 active:text-rose-700 transition-colors py-2 rounded-lg focus:outline-none bg-slate-50"
                 >
                   Logout
                 </button>
